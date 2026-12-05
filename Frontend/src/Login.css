@@ -1,0 +1,156 @@
+html,body,#root {
+    margin: 0;
+    min-height: 100%;
+    background: black;
+}
+.page {
+    position: relative;
+    min-height: 100vh;
+    background: black;
+    isolation: isolate
+}
+.body {
+    isolation:isolate;
+}
+.glow{
+    width:1500px;
+    height:1500px;
+    border-radius:50%;
+    background:radial-gradient(circle at 50% 50%,rgba(59, 130, 246, 0.30), transparent 60%);
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    pointer-events:none;
+    z-index:-1;
+}
+.title h1{
+    text-align:center;
+    font-size:30px;
+    letter-spacing: 5px;
+    color:white;
+}
+.description h3{
+    font-size:70px;
+    color:white;
+    line-height:1.2;
+    text-align:center;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.description pre p{
+    margin-top:10px;
+    text-align:center;
+    font-size:25px;
+}
+.buttonContainer{
+    display:flex;
+    justify-content:center;
+}
+.loginButton, .registerButton{
+    margin:40px;
+    border:0px;
+    width:200px;
+    height:60px;
+    border-radius:10px;
+    font-size:30px;
+    background-color:#2563A8;
+}
+.loginButton:hover, .registerButton:hover{
+    background-color:#163B70; 
+}
+.loginButton:active, .registerButton:active{
+    background-color:#315F91; 
+}
+.Working h3{
+    font-size:40px;
+    margin:20px;
+    color:white;
+}
+.Working ul{
+    display:flex;
+    margin:20px;
+    font-size:25px;
+    color:white;
+    list-style-type:none;
+}
+.Working ul li{
+    margin:10px;
+    padding-bottom:20px;
+    padding-right:30px;
+}
+.Working ul li h2{
+    line-height:2;
+    color:white;
+}
+.Working ul li p{
+    font-size:20px;
+    color:#9ca3af;
+}
+.num{
+    display:flex;
+    background-color:#163B70;
+    width:50px;
+    height:50px;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+}
+
+
+/*Login Page*/
+.login, .register{
+    height:500px;
+    width:500px;
+    background-color:black;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border:1px solid white;
+    border-radius:10px;
+    overflow:hidden;
+}
+.loginPage, .registerPage{
+    display:flex;
+}
+.loginTitle, .registerTitle{
+    background-color:#163B70;
+    height:30px;
+    width:450px;
+    text-align:center;
+    color:white;
+    font-size:25px;
+}
+.closeButton{
+    background-color:rgb(208, 15, 15);
+    height:30px;
+    width:50px;
+    border:none;
+}
+.loginInput, .registerInput{
+    color:white;
+    font-size:30px;
+    text-align:center;
+    margin-top:50px;
+}
+.loginInput label, .registerInput label{
+    display:inline-block;
+    vertical-align: middle;
+    width:150px;
+    margin-bottom:50px;
+}
+.loginInput input, .registerInput input{
+    height:30px;
+    width:250px;
+    display:inline-block;
+    vertical-align:middle;
+    border:none;
+    box-shadow:none;
+    padding-left:10px;
+    margin-bottom:50px;
+}
+.loginInput input:focus, .registerInput input:focus{
+    outline:none;
+    border:none;
+    box-shadow:none;
+}

@@ -80,4 +80,4 @@ Ensure formatting is consistent and the language is understandable.
 Remove unnecessary repetition and correct obvious errors.
 `;
 
-module.exports=systemInstruction
+export default systemInstruction

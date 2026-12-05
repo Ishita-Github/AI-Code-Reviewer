@@ -1,7 +1,7 @@
-const { execFile } = require("child_process");
-const fs = require("fs/promises");
-const path = require("path");
-const os = require("os");
+import { execFile } from "node:child_process";
+import fs from "node:fs/promises";
+import path from "node:path";
+import os from "node:os";
 
 async function scanCode(code) {
   let dir;
@@ -33,4 +33,4 @@ async function scanCode(code) {
   }
 }
 
-module.exports = scanCode;
+export default scanCode;

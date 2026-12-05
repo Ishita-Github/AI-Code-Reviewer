@@ -1,9 +1,11 @@
-require("dotenv").config();
-const { GoogleGenAI } = require("@google/genai");
+import dotenv from "dotenv";
+import { GoogleGenAI } from "@google/genai";
+dotenv.config()
+
 const ai = new GoogleGenAI({
     apiKey: process.env.GEMINI_API_KEY});
-const systemInstruction=require('../prompts/systeminstructions.prompt');
-const reviewInstruction=require('../prompts/review.prompt')
+import systemInstruction from '../prompts/systeminstructions.prompt.js';
+import reviewInstruction from '../prompts/review.prompt.js';
 
 const responseSchema={
     type: "object",
@@ -79,5 +81,5 @@ response_format: {
     return JSON.parse(fullResponse);
 }
 
-module.exports=generateResponse;
+export default { generateResponse };
 

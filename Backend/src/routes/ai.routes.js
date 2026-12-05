@@ -1,9 +1,9 @@
-const express=require("express");
-const router=express.Router();
-const aiController=require("../controllers/ai.controllers");
-const rateLimiter=require("../middleware/rate.middleware");
+import express from "express";
+import aiController from "../controllers/ai.controllers.js";
+import rateLimiter from "../middleware/rate.middleware.js";
+
+const router = express.Router();
 
 router.post("/get-review",rateLimiter,aiController.getReview);
 
-
-module.exports=router;
+export default router;

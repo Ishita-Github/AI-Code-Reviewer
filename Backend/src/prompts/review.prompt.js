@@ -27,7 +27,7 @@ Do not invent issues or claim code was tested
 without execution evidence.
 `;
 
-module.exports = {
+export default {
     bugDetectionPrompt,
     securityAnalysisPrompt,
     codeQualityPrompt,

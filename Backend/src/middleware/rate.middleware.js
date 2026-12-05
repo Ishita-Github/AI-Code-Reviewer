@@ -1,4 +1,4 @@
-const ratelimit=require('express-rate-limit');
+import ratelimit from 'express-rate-limit';
 
 const aiRateLimit= ratelimit({
     windowMs:60*1000,
@@ -11,4 +11,4 @@ const aiRateLimit= ratelimit({
     }
 });
 
-module.exports = aiRateLimit;
+export default aiRateLimit;

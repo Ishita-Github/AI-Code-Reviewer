@@ -1,5 +1,5 @@
-const aiService = require("../services/ai.service");
-const scanCode = require("../services/semgrep.service");
+import aiService from "../services/ai.service.js";
+import scanCode from "../services/semgrep.service.js";
 
 async function getReview(req, res) {
     const code = req.body.code;
@@ -30,7 +30,7 @@ async function getReview(req, res) {
     console.timeEnd("semgrep");
     console.time("first-chunk");
     let first="true"
-    const response = await aiService(code,language,(chunk) => {
+    const response = await aiService.generateResponse(code,language,(chunk) => {
         if (first) { console.timeEnd("first-chunk"); first = false; }
         res.write(chunk);
     });
@@ -48,6 +48,4 @@ async function getReview(req, res) {
 }
 }
 
-module.exports = {
-    getReview
-};
+export default { getReview};
